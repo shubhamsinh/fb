@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "620715737265",
+    "project_id": "fir-otp-9cb03",
+    "storage_bucket": "fir-otp-9cb03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:620715737265:android:c37f3ecef30398a64e6290",
+        "android_client_info": {
+          "package_name": "com.example.firebase_otp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv-RCr95xtMw7jC-baTjsK6aRy1f2qbcg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
